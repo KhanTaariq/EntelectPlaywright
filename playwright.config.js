@@ -48,6 +48,7 @@ export default defineConfig({
         ...devices['Desktop Chrome'],
         baseURL: process.env.SAUCE_DEMO_URL,
       },
+      testMatch: /tests\/ui\/.*\.spec\.js/,
     },
     {
       name: 'restfulBooker-chromium',
@@ -56,6 +57,7 @@ export default defineConfig({
         ...devices['Desktop Chrome'],
         baseURL: process.env.RESTFUL_BOOKER_URL,
       },
+      testMatch: /tests\/api\/.*\.spec\.js/,
     },
     {
       name: 'sauceDemo-firefox',
@@ -64,6 +66,7 @@ export default defineConfig({
         ...devices['Desktop Firefox'],
         baseURL: 'https://www.saucedemo.com/',
       },
+      testMatch: /tests\/ui\/.*\.spec\.js/,
     },
     {
       name: 'restfulBooker-firefox',
@@ -72,6 +75,7 @@ export default defineConfig({
         ...devices['Desktop Firefox'],
         baseURL: 'https://restful-booker.herokuapp.com/',
       },
+      testMatch: /tests\/api\/.*\.spec\.js/,
     },
   ],
 });
