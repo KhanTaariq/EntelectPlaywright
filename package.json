@@ -1,0 +1,34 @@
+{
+  "name": "entelectplaywright",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KhanTaariq/EntelectPlaywright.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/KhanTaariq/EntelectPlaywright/issues"
+  },
+  "homepage": "https://github.com/KhanTaariq/EntelectPlaywright#readme",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.61.0",
+    "@types/dotenv": "^6.1.1",
+    "@types/node": "^26.0.0",
+    "monocart-reporter": "^2.11.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  },
+  "scripts": {
+    "test:Run all tests with UI on multiple browsers": "npx playwright test --headed",
+    "test:Run all tests headless on multiple browsers": "npx playwright test",
+    "test:Run all saucedemo UI tests chrome browsers": "npx playwright test tests/ui/ --headed --project=sauceDemo-chromium",
+    "test:Run all restfulbooker API tests chrome browsers": "npx playwright test tests/api/ --headed --project=restfulBooker-chromium",
+    "test:Run all tests headless on chrome browsers": "npx playwright test --project=chromium",
+    "test:Open monocart report": "npx monocart show-report monocart-report/index.html"
+  }
+}
