@@ -29,8 +29,11 @@ jobs:
     - name: Install Playwright Browsers
       run: npx playwright install --with-deps
 
-    - name: Run Playwright tests
-      run: npx playwright test
+    - name: Run Playwright UI tests
+      run: npx playwright test --project=sauceDemo-chromium
+
+    - name: Run Playwright Api tests
+      run: npx playwright test --project=restfulBooker-chromium
 
     - name: Upload Monocart Report
       if: always()
