@@ -21,13 +21,16 @@
     "monocart-reporter": "^2.11.3"
   },
   "dependencies": {
-    "dotenv": "^17.4.2"
+    "dotenv": "^17.4.2",
+    "sqlite": "^5.1.1",
+    "sqlite3": "^6.0.1"
   },
   "scripts": {
     "test:Run all tests with UI on multiple browsers": "npx playwright test --headed",
     "test:Run all tests headless on multiple browsers": "npx playwright test",
     "test:Run all saucedemo UI tests chrome browsers": "npx playwright test tests/ui/ --headed --project=sauceDemo-chromium",
     "test:Run all restfulbooker API tests chrome browsers": "npx playwright test tests/api/ --headed --project=restfulBooker-chromium",
+    "test:Run all SQL tests chrome browsers": "npx playwright test tests/sql/ --headed --project=databaseSql-chromium",
     "test:Run all tests headless on chrome browsers": "npx playwright test --project=chromium",
     "test:Open monocart report": "npx monocart show-report monocart-report/index.html"
   }
