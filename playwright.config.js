@@ -60,6 +60,15 @@ export default defineConfig({
       testMatch: /tests\/api\/.*\.spec\.js/,
     },
     {
+      name: 'databaseSql-chromium',
+      use:
+      {
+        ...devices['Desktop Chrome'],
+        
+      },
+      testMatch: /tests\/sql\/.*\.spec\.js/,
+    },
+    {
       name: 'sauceDemo-firefox',
       use: 
       {

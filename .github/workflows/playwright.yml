@@ -35,6 +35,9 @@ jobs:
     - name: Run Playwright Api tests
       run: npx playwright test --project=restfulBooker-chromium
 
+    - name: Run database tests
+      run: npx playwright test tests/sql/ --project=databaseSql-chromium
+
     - name: Upload Monocart Report
       if: always()
       uses: actions/upload-artifact@v4
